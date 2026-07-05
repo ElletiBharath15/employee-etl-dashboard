@@ -1,0 +1,176 @@
+2026-07-05 10:55:10,373 - INFO - Data extracted successfully.
+2026-07-05 10:55:10,373 - INFO - Starting data transformation...
+2026-07-05 10:55:10,396 - INFO - 0 duplicate record(s) removed.
+2026-07-05 10:55:10,402 - INFO - Missing values handled. Age: 2, Salary: 2
+2026-07-05 10:55:10,404 - INFO - Age and Salary converted to integer.
+2026-07-05 10:55:10,404 - INFO - Data transformation completed successfully.
+2026-07-05 10:55:10,457 - INFO - Data loaded into SQLite successfully.
+2026-07-05 10:59:41,554 - INFO - Data extracted successfully.
+2026-07-05 10:59:41,555 - INFO - Starting data transformation...
+2026-07-05 10:59:41,563 - INFO - 0 duplicate record(s) removed.
+2026-07-05 10:59:41,564 - INFO - Missing values handled. Age: 2, Salary: 2
+2026-07-05 10:59:41,565 - INFO - Age and Salary converted to integer.
+2026-07-05 10:59:41,565 - INFO - Data transformation completed successfully.
+2026-07-05 10:59:41,624 - INFO - Data loaded into SQLite successfully.
+2026-07-05 11:03:50,894 - INFO - Logger is working!
+2026-07-05 11:03:51,676 - INFO - Data extracted successfully.
+2026-07-05 11:03:51,677 - INFO - Starting data transformation...
+2026-07-05 11:03:51,689 - INFO - 0 duplicate record(s) removed.
+2026-07-05 11:03:51,693 - INFO - Missing values handled. Age: 2, Salary: 2
+2026-07-05 11:03:51,694 - INFO - Age and Salary converted to integer.
+2026-07-05 11:03:51,694 - INFO - Data transformation completed successfully.
+2026-07-05 11:03:51,772 - INFO - Data loaded into SQLite successfully.
+2026-07-05 11:10:42,333 - INFO - Logger is working!
+2026-07-05 11:10:43,047 - INFO - Data extracted successfully.
+2026-07-05 11:10:43,047 - INFO - Starting data transformation...
+2026-07-05 11:10:43,057 - INFO - 0 duplicate record(s) removed.
+2026-07-05 11:10:43,060 - INFO - Missing values handled. Age: 2, Salary: 2
+2026-07-05 11:10:43,060 - INFO - Age and Salary converted to integer.
+2026-07-05 11:10:43,060 - INFO - Data transformation completed successfully.
+2026-07-05 11:10:43,099 - INFO - Data loaded into SQLite successfully.
+2026-07-05 11:11:04,154 - INFO - Logger is working!
+2026-07-05 11:11:04,575 - INFO - Data extracted successfully.
+2026-07-05 11:11:04,576 - INFO - Starting data transformation...
+2026-07-05 11:11:04,578 - INFO - 0 duplicate record(s) removed.
+2026-07-05 11:11:04,579 - INFO - Missing values handled. Age: 2, Salary: 2
+2026-07-05 11:11:04,579 - INFO - Age and Salary converted to integer.
+2026-07-05 11:11:04,579 - INFO - Data transformation completed successfully.
+2026-07-05 11:11:04,631 - INFO - Data loaded into SQLite successfully.
+2026-07-05 11:12:43,495 - INFO - Data extracted successfully.
+2026-07-05 11:12:43,495 - INFO - Starting data transformation...
+2026-07-05 11:12:43,497 - INFO - 0 duplicate record(s) removed.
+2026-07-05 11:12:43,498 - INFO - Missing values handled. Age: 2, Salary: 2
+2026-07-05 11:12:43,498 - INFO - Age and Salary converted to integer.
+2026-07-05 11:12:43,498 - INFO - Data transformation completed successfully.
+2026-07-05 11:12:43,542 - INFO - Data loaded into SQLite successfully.
+2026-07-05 11:14:20,189 - INFO - Data extracted successfully.
+2026-07-05 11:14:20,189 - INFO - Starting data transformation...
+2026-07-05 11:14:20,191 - INFO - 0 duplicate record(s) removed.
+2026-07-05 11:14:20,192 - INFO - Missing values handled. Age: 2, Salary: 2
+2026-07-05 11:14:20,192 - INFO - Age and Salary converted to integer.
+2026-07-05 11:14:20,192 - INFO - Data transformation completed successfully.
+2026-07-05 11:14:20,251 - INFO - Data loaded into SQLite successfully.
+2026-07-05 11:25:56,025 - INFO - Data extracted successfully.
+2026-07-05 11:25:56,025 - INFO - Starting data transformation...
+2026-07-05 11:25:56,033 - INFO - 0 duplicate record(s) removed.
+2026-07-05 11:25:56,034 - INFO - Missing values handled. Age: 2, Salary: 2
+2026-07-05 11:25:56,036 - INFO - Age and Salary converted to integer.
+2026-07-05 11:25:56,036 - INFO - Data transformation completed successfully.
+2026-07-05 11:25:56,080 - INFO - Data loaded into SQLite successfully.
+2026-07-05 11:29:39,422 - INFO - Data extracted successfully.
+2026-07-05 11:29:39,423 - INFO - Starting data transformation...
+2026-07-05 11:29:39,431 - INFO - 0 duplicate record(s) removed.
+2026-07-05 11:29:39,433 - INFO - Missing values handled. Age: 2, Salary: 2
+2026-07-05 11:29:39,433 - INFO - Age and Salary converted to integer.
+2026-07-05 11:29:39,433 - INFO - Data transformation completed successfully.
+2026-07-05 11:29:39,473 - INFO - Data loaded into SQLite successfully.
+2026-07-05 11:31:07,348 - INFO - Data extracted successfully.
+2026-07-05 11:31:07,348 - INFO - Starting data transformation...
+2026-07-05 11:31:07,351 - INFO - 0 duplicate record(s) removed.
+2026-07-05 11:31:07,353 - INFO - Missing values handled. Age: 2, Salary: 2
+2026-07-05 11:31:07,353 - INFO - Age and Salary converted to integer.
+2026-07-05 11:31:07,353 - INFO - Data transformation completed successfully.
+2026-07-05 11:31:07,412 - INFO - Data loaded into SQLite successfully.
+2026-07-05 11:37:38,225 - INFO - Data extracted successfully.
+2026-07-05 11:37:38,226 - INFO - Starting data transformation...
+2026-07-05 11:37:38,243 - INFO - 0 duplicate record(s) removed.
+2026-07-05 11:37:38,245 - INFO - Missing values handled. Age: 2, Salary: 2
+2026-07-05 11:37:38,246 - INFO - Age and Salary converted to integer.
+2026-07-05 11:37:38,246 - INFO - Data transformation completed successfully.
+2026-07-05 11:37:38,298 - INFO - Data loaded into SQLite successfully.
+2026-07-05 11:37:38,302 - INFO - Data Validation Report Generated.
+2026-07-05 11:56:10,531 - INFO - Data extracted successfully.
+2026-07-05 11:56:10,531 - INFO - Starting data transformation...
+2026-07-05 11:56:10,547 - INFO - 0 duplicate record(s) removed.
+2026-07-05 11:56:10,550 - INFO - Missing values handled. Age: 2, Salary: 2
+2026-07-05 11:56:10,550 - INFO - Age and Salary converted to integer.
+2026-07-05 11:56:10,551 - INFO - Data transformation completed successfully.
+2026-07-05 11:56:10,631 - INFO - Data loaded into SQLite successfully.
+2026-07-05 11:56:45,224 - INFO - Data extracted successfully.
+2026-07-05 11:56:45,224 - INFO - Starting data transformation...
+2026-07-05 11:56:45,226 - INFO - 0 duplicate record(s) removed.
+2026-07-05 11:56:45,227 - INFO - Missing values handled. Age: 2, Salary: 2
+2026-07-05 11:56:45,228 - INFO - Age and Salary converted to integer.
+2026-07-05 11:56:45,228 - INFO - Data transformation completed successfully.
+2026-07-05 11:56:45,272 - INFO - Data loaded into SQLite successfully.
+2026-07-05 11:56:45,278 - INFO - Data Validation Report Generated.
+2026-07-05 11:57:10,287 - INFO - Data extracted successfully.
+2026-07-05 11:57:10,287 - INFO - Starting data transformation...
+2026-07-05 11:57:10,290 - INFO - 0 duplicate record(s) removed.
+2026-07-05 11:57:10,291 - INFO - Missing values handled. Age: 2, Salary: 2
+2026-07-05 11:57:10,293 - INFO - Age and Salary converted to integer.
+2026-07-05 11:57:10,293 - INFO - Data transformation completed successfully.
+2026-07-05 11:57:10,349 - INFO - Data loaded into SQLite successfully.
+2026-07-05 11:57:10,350 - INFO - Data Validation Report Generated.
+2026-07-05 11:58:24,413 - INFO - Data extracted successfully.
+2026-07-05 11:58:24,413 - INFO - Starting data transformation...
+2026-07-05 11:58:24,415 - INFO - 0 duplicate record(s) removed.
+2026-07-05 11:58:24,416 - INFO - Missing values handled. Age: 2, Salary: 2
+2026-07-05 11:58:24,417 - INFO - Age and Salary converted to integer.
+2026-07-05 11:58:24,417 - INFO - Data transformation completed successfully.
+2026-07-05 11:58:24,469 - INFO - Data loaded into SQLite successfully.
+2026-07-05 11:58:24,470 - INFO - Data Validation Report Generated.
+2026-07-05 11:59:59,703 - INFO - Data extracted successfully.
+2026-07-05 11:59:59,705 - INFO - Starting data transformation...
+2026-07-05 11:59:59,707 - INFO - 0 duplicate record(s) removed.
+2026-07-05 11:59:59,708 - INFO - Missing values handled. Age: 2, Salary: 2
+2026-07-05 11:59:59,709 - INFO - Age and Salary converted to integer.
+2026-07-05 11:59:59,709 - INFO - Data transformation completed successfully.
+2026-07-05 11:59:59,759 - INFO - Data loaded into SQLite successfully.
+2026-07-05 11:59:59,760 - INFO - Data Validation Report Generated.
+2026-07-05 12:00:45,170 - INFO - Data extracted successfully.
+2026-07-05 12:00:45,172 - INFO - Starting data transformation...
+2026-07-05 12:00:45,174 - INFO - 0 duplicate record(s) removed.
+2026-07-05 12:00:45,175 - INFO - Missing values handled. Age: 2, Salary: 2
+2026-07-05 12:00:45,175 - INFO - Age and Salary converted to integer.
+2026-07-05 12:00:45,175 - INFO - Data transformation completed successfully.
+2026-07-05 12:00:45,228 - INFO - Data loaded into SQLite successfully.
+2026-07-05 12:00:45,229 - INFO - Data Validation Report Generated.
+2026-07-05 12:02:09,410 - INFO - Data extracted successfully.
+2026-07-05 12:02:09,411 - INFO - Starting data transformation...
+2026-07-05 12:02:09,413 - INFO - 0 duplicate record(s) removed.
+2026-07-05 12:02:09,414 - INFO - Missing values handled. Age: 2, Salary: 2
+2026-07-05 12:02:09,414 - INFO - Age and Salary converted to integer.
+2026-07-05 12:02:09,414 - INFO - Data transformation completed successfully.
+2026-07-05 12:02:09,464 - INFO - Data loaded into SQLite successfully.
+2026-07-05 12:02:09,465 - INFO - Data Validation Report Generated.
+2026-07-05 12:04:47,332 - INFO - Data extracted successfully.
+2026-07-05 12:04:47,333 - INFO - Starting data transformation...
+2026-07-05 12:04:47,335 - INFO - 0 duplicate record(s) removed.
+2026-07-05 12:04:47,336 - INFO - Missing values handled. Age: 2, Salary: 2
+2026-07-05 12:04:47,337 - INFO - Age and Salary converted to integer.
+2026-07-05 12:04:47,337 - INFO - Data transformation completed successfully.
+2026-07-05 12:04:47,391 - INFO - Data loaded into SQLite successfully.
+2026-07-05 12:04:47,392 - INFO - Data Validation Report Generated.
+2026-07-05 12:10:21,867 - INFO - Data extracted successfully.
+2026-07-05 12:10:21,874 - INFO - Starting data transformation...
+2026-07-05 12:10:21,878 - INFO - 0 duplicate record(s) removed.
+2026-07-05 12:10:21,880 - INFO - Missing values handled. Age: 2, Salary: 2
+2026-07-05 12:10:21,880 - INFO - Age and Salary converted to integer.
+2026-07-05 12:10:21,880 - INFO - Data transformation completed successfully.
+2026-07-05 12:10:21,938 - INFO - Data loaded into SQLite successfully.
+2026-07-05 12:10:21,941 - INFO - Data Validation Report Generated.
+2026-07-05 12:11:50,159 - INFO - Data extracted successfully.
+2026-07-05 12:11:50,169 - INFO - Starting data transformation...
+2026-07-05 12:11:50,172 - INFO - 0 duplicate record(s) removed.
+2026-07-05 12:11:50,175 - INFO - Missing values handled. Age: 2, Salary: 2
+2026-07-05 12:11:50,175 - INFO - Age and Salary converted to integer.
+2026-07-05 12:11:50,175 - INFO - Data transformation completed successfully.
+2026-07-05 12:11:50,279 - INFO - Data loaded into SQLite successfully.
+2026-07-05 12:11:50,281 - INFO - Data Validation Report Generated.
+2026-07-05 12:13:26,271 - INFO - Data extracted successfully.
+2026-07-05 12:13:26,274 - INFO - Starting data transformation...
+2026-07-05 12:13:26,277 - INFO - 0 duplicate record(s) removed.
+2026-07-05 12:13:26,279 - INFO - Missing values handled. Age: 2, Salary: 2
+2026-07-05 12:13:26,279 - INFO - Age and Salary converted to integer.
+2026-07-05 12:13:26,280 - INFO - Data transformation completed successfully.
+2026-07-05 12:13:26,318 - INFO - Data loaded into SQLite successfully.
+2026-07-05 12:13:26,319 - INFO - Data Validation Report Generated.
+2026-07-05 12:17:08,688 - INFO - Data extracted successfully.
+2026-07-05 12:17:08,694 - INFO - Starting data transformation...
+2026-07-05 12:17:08,699 - INFO - 1 duplicate record(s) removed.
+2026-07-05 12:17:08,700 - INFO - Missing values handled. Age: 2, Salary: 2
+2026-07-05 12:17:08,701 - INFO - Age and Salary converted to integer.
+2026-07-05 12:17:08,701 - INFO - Data transformation completed successfully.
+2026-07-05 12:17:08,740 - INFO - Data loaded into SQLite successfully.
+2026-07-05 12:17:08,741 - INFO - Data Validation Report Generated.
